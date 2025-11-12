@@ -4,7 +4,7 @@ Repositorio para el ejercicio colaborativo de investigación con agentes de IA (
 
 ## Integrantes
 - Sebastián Pizarro
-- [Nombre de tu compañera]
+- Valeria Lovaton
 
 ## Tema
 **Sesgo y equidad en modelos de lenguaje grandes (LLM)**
